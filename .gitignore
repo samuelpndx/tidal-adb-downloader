@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Runtime state (contains user's personal album list)
+tidal_state.json
+*_state.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
